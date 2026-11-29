@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NEPSE AI Quant Platform</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --notice-bg: #fffbeb;
+      --notice-border: #f59e0b;
+      --max-w: 780px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 0.5rem 1rem;
+      z-index: 100;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      left: 0.75rem;
+      top: 0.75rem;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.25rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 2rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2rem;
+    }
+
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+
+    .updated {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .disclaimer-banner {
+      background: var(--notice-bg);
+      border-left: 4px solid var(--notice-border);
+      padding: 0.9rem 1rem;
+      margin-bottom: 1.75rem;
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      margin: 1.75rem 0 0.5rem;
+      font-size: 1.15rem;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    footer {
+      max-width: var(--max-w);
+      margin: 0 auto 2.5rem;
+      padding: 0 1.25rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.25rem;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="url1">NEPSE AI Quant</a>
+      <nav aria-label="Primary">
+        <a href="url2" aria-current="page">Privacy</a>
+        <a href="url3">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: <span id="last-updated">2026</span></p>
+
+      <div class="disclaimer-banner" role="note">
+        <strong>NOT FINANCIAL ADVICE</strong> &mdash; This platform is for educational and research
+        purposes only. It is not investment advice and must not be relied upon for
+        any financial decision.
+      </div>
+
+      <section>
+        <h2>1. Educational &amp; research purpose</h2>
+        <p>
+          This platform and all of its content, predictions, signals and tools are
+          provided solely for educational and research purposes. They are designed to
+          demonstrate quantitative finance and machine-learning techniques applied to
+          the NEPSE market &mdash; nothing more.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Not financial advice</h2>
+        <p>
+          Nothing on this platform constitutes financial, investment, legal or tax
+          advice. No content is a recommendation to buy, sell or hold any security.
+          Always consult a qualified, licensed financial adviser before making any
+          investment decision.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. No liability</h2>
+        <p>
+          The owner, developers and contributors of this platform shall not be liable
+          for any loss or damage whatsoever &mdash; including, but not limited to,
+          financial losses, lost profits, or indirect or consequential damages &mdash;
+          arising from the use of, or inability to use, this platform, its data, its
+          predictions, or any information derived from it.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Use at your own risk</h2>
+        <p>
+          All predictions, signals and metrics are produced by statistical models and
+          may be inaccurate, incomplete, delayed or simply wrong. You use this
+          platform entirely at your own risk. If using this platform could cause you
+          or anyone else any problem &mdash; financial, legal or otherwise &mdash;
+          <strong>do not use it</strong>.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Data we collect</h2>
+        <p>
+          We collect the minimum data required to operate the platform: dashboard
+          login credentials (stored only as salted password hashes), session tokens,
+          and request metadata used for rate limiting and security. We do not sell
+          your personal data, and we do not use it for advertising.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Market data</h2>
+        <p>
+          Market data displayed on this platform is sourced from public providers and
+          may be stale or incomplete. We make no warranty as to its accuracy,
+          completeness or timeliness. Verify any figure against the official exchange
+          before relying on it.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Changes to this policy</h2>
+        <p>
+          We may update this policy from time to time. Continued use of the platform
+          after changes are posted constitutes acceptance of the revised policy.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Contact</h2>
+        <p>
+          Questions about this policy can be directed to the platform owner through
+          the repository where this project is published.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="url2">Privacy Policy</a>
+      <a href="url3">Terms of Service</a>
+    </div>
+    <div>App v1 &middot; Data v27</div>
+    <div>&copy; <span id="copyright-year">2026</span> NEPSE AI Quant Platform &middot; Educational &amp; research use only</div>
+  </footer>
+
+  <script>
+    (function () {
+      const skipLink = document.querySelector(".skip-link");
+      const mainEl = document.getElementById("main-content");
+      if (skipLink && mainEl) {
+        skipLink.addEventListener("click", function () {
+          mainEl.focus({ preventScroll: true });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
